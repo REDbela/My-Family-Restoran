@@ -108,4 +108,25 @@ document.addEventListener('DOMContentLoaded', () => {
     if (yearElement) {
         yearElement.textContent = new Date().getFullYear();
     }
+
+    /* ===== FLOATING RESERVATION BUTTON HIDE LOGIC ===== */
+    const floatingResBtn = document.getElementById('floatingResBtn');
+    const contactSection = document.getElementById('iletisim');
+
+    const handleFloatingBtn = () => {
+        if (!contactSection || !floatingResBtn) return;
+        
+        const contactTop = contactSection.offsetTop;
+        const scrollPos = window.scrollY + window.innerHeight;
+
+        // Hide when reaching the contact section
+        if (scrollPos > contactTop + 100) {
+            floatingResBtn.classList.add('hidden');
+        } else {
+            floatingResBtn.classList.remove('hidden');
+        }
+    };
+
+    window.addEventListener('scroll', handleFloatingBtn);
+    handleFloatingBtn(); // Initialize state
 });

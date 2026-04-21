@@ -1113,9 +1113,58 @@ ul {
 }
 
 .back-to-top:hover {
-    transform: translateY(-3px);
     box-shadow: 0 6px 24px rgba(196, 154, 108, 0.5);
 }
+
+/* ===== FLOATING RESERVATION BUTTON ===== */
+.floating-res-btn {
+    position: fixed;
+    left: 40px;
+    bottom: 40px;
+    background: var(--brown-dark);
+    color: white !important;
+    padding: 12px 28px;
+    border-radius: 50px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    z-index: 998;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+    transition: all var(--transition-normal);
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 0.95rem;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.floating-res-btn:hover {
+    transform: translateY(-5px) scale(1.03);
+    background: var(--brown);
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.3);
+}
+
+.res-btn-icon {
+    width: 32px;
+    height: 32px;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.res-btn-icon svg {
+    width: 18px;
+    height: 18px;
+    stroke: var(--white);
+}
+
+.floating-res-btn.hidden {
+    opacity: 0;
+    visibility: hidden;
+    transform: translateX(-60px);
+}
+
 
 /* ===== RESPONSIVE ===== */
 @media (max-width: 1024px) {
@@ -1306,6 +1355,18 @@ ul {
         justify-content: center;
         margin-top: 10px;
     }
+
+    .floating-res-btn {
+        left: 20px;
+        bottom: 20px;
+        padding: 12px;
+        font-size: 0.85rem;
+    }
+
+    .floating-res-btn span {
+        display: none; /* Icon only on mobile */
+    }
+
 
 
     .footer-links {
