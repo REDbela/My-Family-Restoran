@@ -1,0 +1,556 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Family Restoran</title>
+    <meta name="description"
+        content="My Family Restoran - Geleneksel lezzetler, modern sunum, aile sıcaklığı. Kahvaltı ve yemek için ailenizle birlikte bekliyoruz.">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="assets/favicon.ico" type="image/x-icon">
+</head>
+
+<body>
+
+    <!-- MOBILE OVERLAY -->
+    <div class="mobile-overlay" id="mobileOverlay"></div>
+
+    <!-- NAVIGATION -->
+    <nav class="navbar" id="navbar">
+        <div class="container">
+            <a href="#anasayfa" class="nav-logo">
+                <img src="assets/logo.jpg" alt="My Family Logo" class="nav-logo-img">
+                <div class="nav-logo-text">My Family <span>Restoran</span></div>
+            </a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#anasayfa" class="active">Ana Sayfa</a></li>
+                <li><a href="#hakkimizda">Hakkımızda</a></li>
+                <li><a href="#menu">Menü</a></li>
+
+                <li><a href="#galeri">Galeri</a></li>
+            </ul>
+            <button class="nav-toggle" id="navToggle" aria-label="Menü">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <section class="hero" id="anasayfa">
+        <div class="hero-bg">
+            <img src="assets/hero_breakfast.png" alt="Sıcak aile kahvaltı ortamı" loading="eager">
+        </div>
+        <div class="hero-overlay"></div>
+        <div class="hero-decor hero-decor-1"></div>
+        <div class="hero-decor hero-decor-2"></div>
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-badge">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path
+                            d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" />
+                    </svg>
+                    Aile Dostu Restoran
+                </div>
+                <h1>Ailece <span class="highlight">keyifle</span> vakit geçirebileceğiniz bir ortam</h1>
+                <p class="hero-subtitle">Geleneksel lezzetler, samimi bir atmosfer. Kahvaltıdan akşam yemeğine,
+                    ailenizle birlikte özel anlar yaşayın.</p>
+                <div class="hero-buttons">
+                    <a href="#menu" class="btn btn-hero-menu">
+                        <span>Lezzetlerimizi Keşfedin</span>
+                        <div class="btn-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                                <path d="M5 12h14M12 5l7 7-7 7" />
+                            </svg>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ABOUT SECTION -->
+    <section class="section about" id="hakkimizda">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-image fade-up">
+                    <img src="assets/gallery_food.png" alt="My Family Restoran kahvaltı sunumu">
+                    <div class="about-image-badge">
+                        <div class="badge-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                stroke-linecap="round" stroke-linejoin="round">
+                                <path
+                                    d="m12 3 1.912 5.813a2 2 0 0 0 1.275 1.275L21 12l-5.813 1.912a2 2 0 0 0-1.275 1.275L12 21l-1.912-5.813a2 2 0 0 0-1.275-1.275L3 12l5.813-1.912a2 2 0 0 0 1.275-1.275L12 3Z" />
+                            </svg>
+                        </div>
+                        <div class="badge-text">
+                            Her Gün Taze
+                            <span>Günlük tedarik</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-content fade-up">
+                    <span class="section-label">Hakkımızda</span>
+                    <h2 class="section-title">Ailenizle Keyifli Anlar İçin Buradayız</h2>
+                    <p class="about-text">
+                        My Family Restoran, ailelerin rahatça vakit geçirebileceği sıcak bir ortam sunar.
+                        Geleneksel lezzetleri modern sunumlarla buluşturuyoruz. Kahvaltıdan akşam yemeğine
+                        kadar her öğünde, ev yapımı tatları sofranıza getiriyoruz.
+                    </p>
+                    <p class="about-text">
+                        Amacımız sadece yemek sunmak değil; ailenizle birlikte güzel anılar biriktireceğiniz
+                        huzurlu bir ortam yaratmak. Temiz, düzenli ve samimi mekanımızda kendinizi evinizde
+                        hissedin.
+                    </p>
+                    <div class="about-highlights">
+                        <div class="about-highlight">
+                            <div class="about-highlight-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                    stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M12 22a9 9 0 1 0-9-9c0 5 4 9 9 9z" />
+                                    <path d="M6 13a3 3 0 1 0 6 0 3 3 0 0 0-6 0z" />
+                                </svg>
+                            </div>
+                            <div>
+                                <h4>Zengin Kahvaltı</h4>
+                                <p>Serpme & açık büfe seçenekleri</p>
+                            </div>
+                        </div>
+                        <div class="about-highlight">
+                            <div class="about-highlight-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                    stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z" />
+                                    <polyline points="9 22 9 12 15 12 15 22" />
+                                </svg>
+                            </div>
+                            <div>
+                                <h4>Ev Hissi</h4>
+                                <p>Sıcak ve samimi atmosfer</p>
+                            </div>
+                        </div>
+                        <div class="about-highlight">
+                            <div class="about-highlight-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                    stroke-linecap="round" stroke-linejoin="round">
+                                    <circle cx="12" cy="12" r="10" />
+                                    <path d="M8 14.5a3.5 3.5 0 0 0 8 0" />
+                                    <path d="M9 9h.01" />
+                                    <path d="M15 9h.01" />
+                                </svg>
+                            </div>
+                            <div>
+                                <h4>Çocuk Dostu</h4>
+                                <p>Aileler için uygun mekan</p>
+                            </div>
+                        </div>
+                        <div class="about-highlight">
+                            <div class="about-highlight-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                    stroke-linecap="round" stroke-linejoin="round">
+                                    <polygon
+                                        points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
+                                </svg>
+                            </div>
+                            <div>
+                                <h4>Kaliteli Hizmet</h4>
+                                <p>Güler yüzlü ekip</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- MENU SECTION -->
+    <section class="section menu" id="menu">
+        <div class="container">
+            <div class="section-header fade-up">
+                <span class="section-label">Lezzetlerimiz</span>
+                <h2 class="section-title">Menümüz</h2>
+                <p class="section-desc">Geleneksel Türk mutfağının en sevilen lezzetlerini, taze malzemelerle özenle
+                    hazırlıyoruz.</p>
+                <div class="section-divider"></div>
+            </div>
+
+
+            <!-- KAHVALTI -->
+            <div class="menu-category-header fade-up">
+                <h3>Kahvaltı</h3>
+            </div>
+            <div class="menu-grid" id="menu-kahvalti">
+                <div class="menu-card fade-up">
+                    <div class="menu-card-image">
+                        <img src="https://images.unsplash.com/photo-1525351484163-7529414344d8?w=400&h=300&fit=crop"
+                            alt="Serpme Kahvaltı">
+                    </div>
+                    <div class="menu-card-content">
+                        <div class="menu-card-badge">
+                            <svg style="width:12px;height:12px;margin-right:4px" viewBox="0 0 24 24" fill="none"
+                                stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                                <polygon
+                                    points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
+                            </svg>
+                            Popüler
+                        </div>
+                        <h3 class="menu-card-title">Serpme Kahvaltı</h3>
+                        <p class="menu-card-desc">Zengin peynir tabağı, zeytin çeşitleri, reçeller, bal, kaymak, taze
+                            ekmek, çay</p>
+                        <span class="menu-card-price">₺250 <small
+                                style="font-size:0.7em; color:var(--text-light); font-weight:400">/ kişi</small></span>
+                    </div>
+                </div>
+                <div class="menu-card fade-up">
+                    <div class="menu-card-image">
+                        <img src="https://images.unsplash.com/photo-1590947132387-155cc02f3212?w=400&h=300&fit=crop"
+                            alt="Menemen">
+                    </div>
+                    <div class="menu-card-content">
+                        <h3 class="menu-card-title">Menemen</h3>
+                        <p class="menu-card-desc">Domates, biber ve yumurta ile hazırlanan geleneksel lezzet</p>
+                        <span class="menu-card-price">₺120</span>
+                    </div>
+                </div>
+                <div class="menu-card fade-up">
+                    <div class="menu-card-image">
+                        <img src="https://images.unsplash.com/photo-1623428187969-5da2dcea5ebf?w=400&h=300&fit=crop"
+                            alt="Sahanda Yumurta">
+                    </div>
+                    <div class="menu-card-content">
+                        <h3 class="menu-card-title">Sahanda Yumurta</h3>
+                        <p class="menu-card-desc">Sucuklu, pastırmalı veya sade seçenekleri ile</p>
+                        <span class="menu-card-price">₺110</span>
+                    </div>
+                </div>
+                <div class="menu-card fade-up">
+                    <div class="menu-card-image">
+                        <img src="https://images.unsplash.com/photo-1506459225024-1428097a7e18?w=400&h=300&fit=crop"
+                            alt="Kahvaltı Tabağı">
+                    </div>
+                    <div class="menu-card-content">
+                        <h3 class="menu-card-title">Kahvaltı Tabağı</h3>
+                        <p class="menu-card-desc">Peynir, zeytin, domates, salatalık, yumurta, reçel ve taze ekmek</p>
+                        <span class="menu-card-price">₺150</span>
+                    </div>
+                </div>
+                <div class="menu-card fade-up">
+                    <div class="menu-card-image">
+                        <img src="https://images.unsplash.com/photo-1528207776546-365bb710ee93?w=400&h=300&fit=crop"
+                            alt="Gözleme">
+                    </div>
+                    <div class="menu-card-content">
+                        <div class="menu-card-badge">
+                            <svg style="width:12px;height:12px;margin-right:4px" viewBox="0 0 24 24" fill="none"
+                                stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                                <path
+                                    d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z" />
+                                <path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12" />
+                            </svg>
+                            Ev Yapımı
+                        </div>
+                        <h3 class="menu-card-title">Gözleme</h3>
+                        <p class="menu-card-desc">Peynirli, patatesli veya kıymalı seçenekler</p>
+                        <span class="menu-card-price">₺90</span>
+                    </div>
+                </div>
+                <div class="menu-card fade-up">
+                    <div class="menu-card-image">
+                        <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=400&h=300&fit=crop"
+                            alt="Pide">
+                    </div>
+                    <div class="menu-card-content">
+                        <h3 class="menu-card-title">Açma & Poğaça</h3>
+                        <p class="menu-card-desc">Günlük taze hamur işleri</p>
+                        <span class="menu-card-price">₺45</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ANA YEMEKLER -->
+            <div class="menu-category-header fade-up">
+                <h3>Ana Yemekler</h3>
+            </div>
+            <div class="menu-grid" id="menu-anayemek">
+                <div class="menu-card fade-up">
+                    <div class="menu-card-image">
+                        <img src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?w=400&h=300&fit=crop"
+                            alt="Izgara Köfte">
+                    </div>
+                    <div class="menu-card-content">
+                        <div class="menu-card-badge">
+                            <svg style="width:12px;height:12px;margin-right:4px" viewBox="0 0 24 24" fill="none"
+                                stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                                <polygon
+                                    points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
+                            </svg>
+                            Popüler
+                        </div>
+                        <h3 class="menu-card-title">Izgara Köfte</h3>
+                        <p class="menu-card-desc">El yapımı köfte, yanında pilav, salata ve közlenmiş biber</p>
+                        <span class="menu-card-price">₺180</span>
+                    </div>
+                </div>
+                <div class="menu-card fade-up">
+                    <div class="menu-card-image">
+                        <img src="https://images.unsplash.com/photo-1603360946369-dc9bb6258143?w=400&h=300&fit=crop"
+                            alt="Tavuk Pirzola">
+                    </div>
+                    <div class="menu-card-content">
+                        <h3 class="menu-card-title">Tavuk Izgara</h3>
+                        <p class="menu-card-desc">Marine edilmiş tavuk göğsü, mevsim sebzeleri ve pilav</p>
+                        <span class="menu-card-price">₺160</span>
+                    </div>
+                </div>
+                <div class="menu-card fade-up">
+                    <div class="menu-card-image">
+                        <img src="https://images.unsplash.com/photo-1547592180-85f173990554?w=400&h=300&fit=crop"
+                            alt="Kuru Fasulye">
+                    </div>
+                    <div class="menu-card-content">
+                        <div class="menu-card-badge">
+                            <svg style="width:12px;height:12px;margin-right:4px" viewBox="0 0 24 24" fill="none"
+                                stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z" />
+                                <polyline points="9 22 9 12 15 12 15 22" />
+                            </svg>
+                            Ev Yemeği
+                        </div>
+                        <h3 class="menu-card-title">Kuru Fasulye</h3>
+                        <p class="menu-card-desc">Geleneksel tarif ile hazırlanan kuru fasulye, yanında pilav</p>
+                        <span class="menu-card-price">₺130</span>
+                    </div>
+                </div>
+                <div class="menu-card fade-up">
+                    <div class="menu-card-image">
+                        <img src="https://images.unsplash.com/photo-1574484284002-952d92456975?w=400&h=300&fit=crop"
+                            alt="Etli Güveç">
+                    </div>
+                    <div class="menu-card-content">
+                        <h3 class="menu-card-title">Etli Güveç</h3>
+                        <p class="menu-card-desc">Kuşbaşı et, patates, biber ve domates ile fırında güveç</p>
+                        <span class="menu-card-price">₺195</span>
+                    </div>
+                </div>
+                <div class="menu-card fade-up">
+                    <div class="menu-card-image">
+                        <img src="https://images.unsplash.com/photo-1585937421612-70a008356fbe?w=400&h=300&fit=crop"
+                            alt="Pide">
+                    </div>
+                    <div class="menu-card-content">
+                        <h3 class="menu-card-title">Kaşarlı Pide</h3>
+                        <p class="menu-card-desc">Taze hamurdan, bol kaşar peynirli pide</p>
+                        <span class="menu-card-price">₺140</span>
+                    </div>
+                </div>
+                <div class="menu-card fade-up">
+                    <div class="menu-card-image">
+                        <img src="https://images.unsplash.com/photo-1512058564366-18510be2db19?w=400&h=300&fit=crop"
+                            alt="Karışık Salata">
+                    </div>
+                    <div class="menu-card-content">
+                        <h3 class="menu-card-title">Mevsim Salata</h3>
+                        <p class="menu-card-desc">Taze mevsim yeşillikleri, nar ekşili sos ile</p>
+                        <span class="menu-card-price">₺75</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- TATLILAR -->
+            <div class="menu-category-header fade-up">
+                <h3>Tatlılar & İçecekler</h3>
+            </div>
+            <div class="menu-grid" id="menu-tatli">
+                <div class="menu-card fade-up">
+                    <div class="menu-card-image">
+                        <img src="https://images.unsplash.com/photo-1519676867240-f03562e64548?w=400&h=300&fit=crop"
+                            alt="Künefe">
+                    </div>
+                    <div class="menu-card-content">
+                        <div class="menu-card-badge">
+                            <svg style="width:12px;height:12px;margin-right:4px" viewBox="0 0 24 24" fill="none"
+                                stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                                <polygon
+                                    points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
+                            </svg>
+                            Favorimiz
+                        </div>
+                        <h3 class="menu-card-title">Künefe</h3>
+                        <p class="menu-card-desc">Peynirli, fıstıklı, geleneksel tarif ile hazırlanan künefe</p>
+                        <span class="menu-card-price">₺120</span>
+                    </div>
+                </div>
+                <div class="menu-card fade-up">
+                    <div class="menu-card-image">
+                        <img src="https://images.unsplash.com/photo-1598110750624-207050c4f28c?w=400&h=300&fit=crop"
+                            alt="Sütlaç">
+                    </div>
+                    <div class="menu-card-content">
+                        <h3 class="menu-card-title">Fırın Sütlaç</h3>
+                        <p class="menu-card-desc">Geleneksel fırın sütlaç, üzeri kızarmış</p>
+                        <span class="menu-card-price">₺85</span>
+                    </div>
+                </div>
+                <div class="menu-card fade-up">
+                    <div class="menu-card-image">
+                        <img src="https://images.unsplash.com/photo-1544787219-7f47ccb76574?w=400&h=300&fit=crop"
+                            alt="Türk Çayı">
+                    </div>
+                    <div class="menu-card-content">
+                        <h3 class="menu-card-title">Türk Çayı</h3>
+                        <p class="menu-card-desc">Demlik çay, ince belli bardakta servis</p>
+                        <span class="menu-card-price">₺30</span>
+                    </div>
+                </div>
+                <div class="menu-card fade-up">
+                    <div class="menu-card-image">
+                        <img src="https://images.unsplash.com/photo-1514432324607-a09d9b4aefda?w=400&h=300&fit=crop"
+                            alt="Türk Kahvesi">
+                    </div>
+                    <div class="menu-card-content">
+                        <h3 class="menu-card-title">Türk Kahvesi</h3>
+                        <p class="menu-card-desc">Geleneksel yöntemle pişirilen Türk kahvesi</p>
+                        <span class="menu-card-price">₺50</span>
+                    </div>
+                </div>
+                <div class="menu-card fade-up">
+                    <div class="menu-card-image">
+                        <img src="https://images.unsplash.com/photo-1572442388796-11668a67e53d?w=400&h=300&fit=crop"
+                            alt="Baklava">
+                    </div>
+                    <div class="menu-card-content">
+                        <h3 class="menu-card-title">Baklava</h3>
+                        <p class="menu-card-desc">Fıstıklı, bol şerbetli ev baklavası</p>
+                        <span class="menu-card-price">₺110</span>
+                    </div>
+                </div>
+                <div class="menu-card fade-up">
+                    <div class="menu-card-image">
+                        <img src="https://images.unsplash.com/photo-1558618666-fcd25c85f82e?w=400&h=300&fit=crop"
+                            alt="Taze Sıkılmış Meyve Suyu">
+                    </div>
+                    <div class="menu-card-content">
+                        <div class="menu-card-badge">
+                            <svg style="width:12px;height:12px;margin-right:4px" viewBox="0 0 24 24" fill="none"
+                                stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                                <circle cx="12" cy="13" r="9" />
+                                <path d="M12 4v-3" />
+                                <path d="M9 2l6 0" />
+                            </svg>
+                            Taze Sıkım
+                        </div>
+                        <h3 class="menu-card-title">Taze Meyve Suyu</h3>
+                        <p class="menu-card-desc">Portakal, nar veya karışık meyve suyu</p>
+                        <span class="menu-card-price">₺60</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+    <!-- GALLERY SECTION -->
+    <section class="section gallery" id="galeri">
+        <div class="container">
+            <div class="section-header fade-up">
+                <span class="section-label">Mekanımız</span>
+                <h2 class="section-title">Galeri</h2>
+                <p class="section-desc">Sıcak atmosferimizi ve lezzetlerimizi yakından tanıyın.</p>
+            </div>
+
+            <div class="menu-category-header fade-up" style="margin-bottom: 25px;">
+                <h3>Mekan ve Lezzetlerimiz</h3>
+            </div>
+            <div class="gallery-grid">
+                <div class="gallery-item tall fade-up" data-category="kahvalti" onclick="openLightbox(this)">
+                    <img src="assets/hero_breakfast.png" alt="Kahvaltı Sofrası" loading="lazy">
+                    <div class="gallery-item-overlay">
+                        <span>Kahvaltı Sofrası</span>
+                    </div>
+                </div>
+                <div class="gallery-item fade-up" data-category="kahvalti yemekler" onclick="openLightbox(this)">
+                    <img src="assets/gallery_food.png" alt="Serpme Kahvaltı" loading="lazy">
+                    <div class="gallery-item-overlay">
+                        <span>Serpme Kahvaltı</span>
+                    </div>
+                </div>
+                <div class="gallery-item fade-up" data-category="mekan" onclick="openLightbox(this)">
+                    <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=600&h=400&fit=crop"
+                        alt="Restoran İç Mekan" loading="lazy">
+                    <div class="gallery-item-overlay">
+                        <span>İç Mekan</span>
+                    </div>
+                </div>
+                <div class="gallery-item fade-up" data-category="tatlilar" onclick="openLightbox(this)">
+                    <img src="assets/gallery_dessert.png" alt="Tatlı Sunumu" loading="lazy">
+                    <div class="gallery-item-overlay">
+                        <span>Tatlı Sunumu</span>
+                    </div>
+                </div>
+                <div class="gallery-item fade-up" data-category="mekan" onclick="openLightbox(this)">
+                    <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=600&h=400&fit=crop"
+                        alt="Yemek Sunumu" loading="lazy">
+                    <div class="gallery-item-overlay">
+                        <span>Aile Ortamı</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- LIGHTBOX -->
+    <div class="lightbox" id="lightbox">
+        <button class="lightbox-close" onclick="closeLightbox()" aria-label="Kapat">✕</button>
+        <img src="" alt="Büyütülmüş görsel" id="lightboxImg">
+    </div>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <img src="assets/logo.jpg" alt="My Family Logo" class="footer-logo-img">
+                    <div>
+                        <h3>My Family Restoran</h3>
+                        <p>Aile sıcaklığında lezzetler</p>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <a href="#anasayfa">Ana Sayfa</a>
+                    <a href="#hakkimizda">Hakkımızda</a>
+                    <a href="#menu">Menü</a>
+                    <a href="#galeri">Galeri</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© <span id="currentYear"></span> My Family Restoran — Tüm hakları saklıdır.</p>
+                <div class="demo-badge">
+                    <span>
+                        <svg style="width:14px;height:14px" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <rect x="8" y="2" width="8" height="4" rx="1" ry="1" />
+                            <path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2" />
+                        </svg>
+                    </span>
+                    Bu site bir demo çalışmasıdır
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- BACK TO TOP -->
+    <button class="back-to-top" id="backToTop" aria-label="Yukarı dön"
+        onclick="window.scrollTo({top:0,behavior:'smooth'})">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+            <path d="M18 15l-6-6-6 6" />
+        </svg>
+    </button>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
